@@ -1,19 +1,33 @@
 {
- "generated_at": "2026-11-29T16:00:29+08:00",
- "last_scraped_at": "2026-11-29T16:00:29+08:00",
+ "generated_at": "2026-11-29T16:30:27+08:00",
+ "last_scraped_at": "2026-11-29T16:30:27+08:00",
  "ranges": {
   "tomorrow": {
    "label": "明天",
    "start_date": "2026-11-30",
    "end_date": "2026-11-30",
-   "count": 37,
+   "count": 51,
    "data": [
+    {
+     "stock_code": "000639",
+     "short_name": "ST西王",
+     "title": "关于公司股票交易可能被实施退市风险警示的进展公告",
+     "publish_time": "2026-11-30T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-11-30/1225694399.PDF"
+    },
     {
      "stock_code": "000712",
      "short_name": "锦龙股份",
      "title": "关于股东股份被司法拍卖的提示性公告",
      "publish_time": "2026-11-30T00:00:00+08:00",
      "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-11-30/1225692011.PDF"
+    },
+    {
+     "stock_code": "002303",
+     "short_name": "美盈森",
+     "title": "关于收到民事裁定书的公告",
+     "publish_time": "2026-11-30T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-11-30/1225694400.PDF"
     },
     {
      "stock_code": "002310",
@@ -23,11 +37,67 @@
      "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-11-30/1225692155.PDF"
     },
     {
+     "stock_code": "002324",
+     "short_name": "普利特",
+     "title": "第七届董事会第十二次会议决议公告",
+     "publish_time": "2026-11-30T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-11-30/1225694397.PDF"
+    },
+    {
+     "stock_code": "002324",
+     "short_name": "普利特",
+     "title": "关于控股子公司实施股权激励计划暨关联交易的公告",
+     "publish_time": "2026-11-30T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-11-30/1225694398.PDF"
+    },
+    {
+     "stock_code": "002569",
+     "short_name": "*ST步森",
+     "title": "关于重大诉讼进展的公告",
+     "publish_time": "2026-11-30T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-11-30/1225694401.PDF"
+    },
+    {
+     "stock_code": "002569",
+     "short_name": "*ST步森",
+     "title": "关于公司及下属公司部分银行账户解除冻结及新增冻结的公告",
+     "publish_time": "2026-11-30T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-11-30/1225694402.PDF"
+    },
+    {
      "stock_code": "002587",
      "short_name": "奥拓电子",
      "title": "关于首次回购公司股份的公告",
      "publish_time": "2026-11-30T00:00:00+08:00",
      "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-11-30/1225693409.PDF"
+    },
+    {
+     "stock_code": "300426",
+     "short_name": "华智数媒",
+     "title": "第五届董事会第二十七次会议决议公告",
+     "publish_time": "2026-11-30T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-11-30/1225694380.PDF"
+    },
+    {
+     "stock_code": "300426",
+     "short_name": "华智数媒",
+     "title": "关于召开2026年第三次临时股东会的通知",
+     "publish_time": "2026-11-30T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-11-30/1225694381.PDF"
+    },
+    {
+     "stock_code": "300426",
+     "short_name": "华智数媒",
+     "title": "关于接受控股股东担保并向其提供反担保暨关联交易的公告",
+     "publish_time": "2026-11-30T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-11-30/1225694382.PDF"
+    },
+    {
+     "stock_code": "300426",
+     "short_name": "华智数媒",
+     "title": "光大证券股份有限公司关于华智数媒接受控股股东担保并向其提供反担保暨关联交易的核查意见",
+     "publish_time": "2026-11-30T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-11-30/1225694383.PDF"
     },
     {
      "stock_code": "301257",
@@ -105,6 +175,34 @@
      "title": "关于发行股份及支付现金购买资产并募集配套资金暨关联交易事项恢复审核的公告",
      "publish_time": "2026-11-30T00:00:00+08:00",
      "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-11-30/1225694369.PDF"
+    },
+    {
+     "stock_code": "600371",
+     "short_name": "万向德农",
+     "title": "万向德农股份公司关于召开2026年第二次临时股东会的通知",
+     "publish_time": "2026-11-30T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-11-30/1225694403.PDF"
+    },
+    {
+     "stock_code": "600371",
+     "short_name": "万向德农",
+     "title": "万向德农股份公司控股子公司向关联人出售资产公告",
+     "publish_time": "2026-11-30T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-11-30/1225694404.PDF"
+    },
+    {
+     "stock_code": "600371",
+     "short_name": "万向德农",
+     "title": "万向德农股份公司第十届董事会第九次会议决议公告",
+     "publish_time": "2026-11-30T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-11-30/1225694405.PDF"
+    },
+    {
+     "stock_code": "600371",
+     "short_name": "万向德农",
+     "title": "德农种业股份公司拟出售其持有的部分玉米种子资产评估报告",
+     "publish_time": "2026-11-30T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-11-30/1225694406.PDF"
     },
     {
      "stock_code": "601222",
