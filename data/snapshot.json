@@ -1,19 +1,54 @@
 {
- "generated_at": "2026-12-03T16:30:32+08:00",
- "last_scraped_at": "2026-12-03T16:30:32+08:00",
+ "generated_at": "2026-12-03T17:00:31+08:00",
+ "last_scraped_at": "2026-12-03T17:00:31+08:00",
  "ranges": {
   "tomorrow": {
    "label": "明天",
    "start_date": "2026-12-04",
    "end_date": "2026-12-04",
-   "count": 112,
+   "count": 230,
    "data": [
+    {
+     "stock_code": "000056",
+     "short_name": "*ST皇庭",
+     "title": "关于5%以上股东所持股份被二次司法拍卖的进展公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705301.PDF"
+    },
+    {
+     "stock_code": "000166",
+     "short_name": "申万宏源",
+     "title": "关于申万宏源证券有限公司2026年面向专业投资者公开发行短期公司债券（第四期）（品种一）本息兑付并摘牌的公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705315.PDF"
+    },
+    {
+     "stock_code": "000533",
+     "short_name": "顺钠股份",
+     "title": "关于回购公司股份的进展公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705260.PDF"
+    },
     {
      "stock_code": "000555",
      "short_name": "神州信息",
      "title": "关于为全资子公司提供担保的进展公告",
      "publish_time": "2026-12-04T00:00:00+08:00",
      "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705084.PDF"
+    },
+    {
+     "stock_code": "000581",
+     "short_name": "威孚高科",
+     "title": "无锡威孚高科技集团股份有限公司2025年面向专业投资者公开发行科技创新公司债券（专项用于465现代产业集群）2026年付息公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705254.PDF"
+    },
+    {
+     "stock_code": "000777",
+     "short_name": "中核科技",
+     "title": "关于控股股东增持公司股份计划实施完毕的公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705302.PDF"
     },
     {
      "stock_code": "000815",
@@ -30,6 +65,13 @@
      "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705149.PDF"
     },
     {
+     "stock_code": "000987",
+     "short_name": "越秀资本",
+     "title": "关于增持北京控股股份的进展公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705317.PDF"
+    },
+    {
      "stock_code": "001218",
      "short_name": "丽臣实业",
      "title": "关于公司及全资子公司向银行申请授信额度及担保事项的进展公告",
@@ -42,6 +84,13 @@
      "title": "关于为全资子公司提供担保的进展公告",
      "publish_time": "2026-12-04T00:00:00+08:00",
      "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705032.PDF"
+    },
+    {
+     "stock_code": "001283",
+     "short_name": "豪鹏科技",
+     "title": "关于公司对全资子公司提供担保的进展公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705225.PDF"
     },
     {
      "stock_code": "001696",
@@ -79,11 +128,88 @@
      "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705146.PDF"
     },
     {
+     "stock_code": "002024",
+     "short_name": "ST易购",
+     "title": "关于变更投资者联系电话的公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705210.PDF"
+    },
+    {
+     "stock_code": "002025",
+     "short_name": "航天电器",
+     "title": "贵州航天电器股份有限公司第八届董事会第七次会议决议公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705271.PDF"
+    },
+    {
+     "stock_code": "002025",
+     "short_name": "航天电器",
+     "title": "贵州航天电器股份有限公司关于公司高级管理人员变动的公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705272.PDF"
+    },
+    {
+     "stock_code": "002119",
+     "short_name": "康强电子",
+     "title": "第八届董事会第十四次会议决议公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705207.PDF"
+    },
+    {
+     "stock_code": "002119",
+     "short_name": "康强电子",
+     "title": "关于召开2026年第三次临时股东会的通知",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705208.PDF"
+    },
+    {
+     "stock_code": "002119",
+     "short_name": "康强电子",
+     "title": "关于拟变更会计师事务所的公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705209.PDF"
+    },
+    {
+     "stock_code": "002122",
+     "short_name": "汇洲智能",
+     "title": "关于股票交易异常波动公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705305.PDF"
+    },
+    {
+     "stock_code": "002145",
+     "short_name": "钛能化学",
+     "title": "关于取得金融机构股票回购专项贷款承诺函的公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705316.PDF"
+    },
+    {
+     "stock_code": "002174",
+     "short_name": "游族网络",
+     "title": "关于回购股份事项前十名股东及前十名无限售条件股东持股情况的公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705296.PDF"
+    },
+    {
      "stock_code": "002176",
      "short_name": "江特电机",
      "title": "关于取得金融机构股票回购专项贷款承诺函的公告",
      "publish_time": "2026-12-04T00:00:00+08:00",
      "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705147.PDF"
+    },
+    {
+     "stock_code": "002266",
+     "short_name": "浙富控股",
+     "title": "关于控股股东部分股份质押的公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705278.PDF"
+    },
+    {
+     "stock_code": "002323",
+     "short_name": "*ST雅博",
+     "title": "关于对外投资的进展公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705295.PDF"
     },
     {
      "stock_code": "002350",
@@ -121,11 +247,74 @@
      "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705034.PDF"
     },
     {
+     "stock_code": "002626",
+     "short_name": "金达威",
+     "title": "关于使用部分闲置募集资金进行现金管理的进展公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705211.PDF"
+    },
+    {
+     "stock_code": "002626",
+     "short_name": "金达威",
+     "title": "关于注销募集资金专项账户的公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705212.PDF"
+    },
+    {
+     "stock_code": "002626",
+     "short_name": "金达威",
+     "title": "2026年员工持股计划第一次持有人会议决议公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705213.PDF"
+    },
+    {
+     "stock_code": "002627",
+     "short_name": "三峡旅游",
+     "title": "关于2022年度业绩补偿所涉诉讼事项的进展公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705300.PDF"
+    },
+    {
+     "stock_code": "002677",
+     "short_name": "浙江美大",
+     "title": "第七届董事会第二次会议决议的公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705381.PDF"
+    },
+    {
+     "stock_code": "002677",
+     "short_name": "浙江美大",
+     "title": "关于财务负责人辞职暨指定总经理代行财务负责人职责的公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705382.PDF"
+    },
+    {
      "stock_code": "002694",
      "short_name": "*ST顾地",
      "title": "关于转让控股子公司股权暨关联交易完成的公告",
      "publish_time": "2026-12-04T00:00:00+08:00",
      "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705103.PDF"
+    },
+    {
+     "stock_code": "002767",
+     "short_name": "先锋电子",
+     "title": "股票交易异常波动公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705275.PDF"
+    },
+    {
+     "stock_code": "002793",
+     "short_name": "罗欣药业",
+     "title": "关于2024年员工持股计划首次授予部分第二个锁定期及预留授予部分第一个锁定期届满的提示性公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705261.PDF"
+    },
+    {
+     "stock_code": "002812",
+     "short_name": "恩捷股份",
+     "title": "关于注销部分募集资金专户的公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705224.PDF"
     },
     {
      "stock_code": "002828",
@@ -135,11 +324,102 @@
      "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705033.PDF"
     },
     {
+     "stock_code": "002868",
+     "short_name": "绿康生化",
+     "title": "关于出售福建绿安生物农药有限公司股权的进展暨完成工商变更登记的公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705320.PDF"
+    },
+    {
+     "stock_code": "002872",
+     "short_name": "天圣制药",
+     "title": "关于氟康唑氯化钠注射液通过仿制药一致性评价的公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705274.PDF"
+    },
+    {
+     "stock_code": "002899",
+     "short_name": "英派斯",
+     "title": "关于首次回购公司股份的公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705273.PDF"
+    },
+    {
+     "stock_code": "002917",
+     "short_name": "金奥博",
+     "title": "关于使用暂时闲置募集资金进行现金管理的进展公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705293.PDF"
+    },
+    {
+     "stock_code": "002917",
+     "short_name": "金奥博",
+     "title": "关于回购公司股份的进展公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705294.PDF"
+    },
+    {
      "stock_code": "002928",
      "short_name": "华夏航空",
      "title": "关于完成工商变更登记的公告",
      "publish_time": "2026-12-04T00:00:00+08:00",
      "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705085.PDF"
+    },
+    {
+     "stock_code": "002957",
+     "short_name": "科瑞技术",
+     "title": "关于公司放弃控股子公司股权转让优先购买权暨关联交易的公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705268.PDF"
+    },
+    {
+     "stock_code": "002957",
+     "short_name": "科瑞技术",
+     "title": "国泰海通证券股份有限公司关于深圳科瑞技术股份有限公司放弃控股子公司股权转让优先购买权暨关联交易的核查意见",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705269.PDF"
+    },
+    {
+     "stock_code": "002957",
+     "short_name": "科瑞技术",
+     "title": "第五届董事会第九次会议决议公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705270.PDF"
+    },
+    {
+     "stock_code": "003816",
+     "short_name": "中国广核",
+     "title": "关于提前赎回“广核转债”的第二次提示性公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705206.PDF"
+    },
+    {
+     "stock_code": "300124",
+     "short_name": "汇川技术",
+     "title": "关于第八期股权激励计划所涉首次授予股票期权登记完成的公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705256.PDF"
+    },
+    {
+     "stock_code": "300243",
+     "short_name": "瑞丰高材",
+     "title": "关于控股股东、实际控制人部分股份质押及解除质押的公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705226.PDF"
+    },
+    {
+     "stock_code": "300249",
+     "short_name": "依米康",
+     "title": "关于取得金融机构股票回购专项贷款承诺书的公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705199.PDF"
+    },
+    {
+     "stock_code": "300633",
+     "short_name": "开立医疗",
+     "title": "关于2025年限制性股票与股票期权激励计划限制性股票第一个归属期归属结果暨股份上市的公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705227.PDF"
     },
     {
      "stock_code": "300865",
@@ -212,6 +492,20 @@
      "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705067.PDF"
     },
     {
+     "stock_code": "600115",
+     "short_name": "中国东航",
+     "title": "中国东方航空股份有限公司董事会2026年第9次会议决议公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705241.PDF"
+    },
+    {
+     "stock_code": "600115",
+     "short_name": "中国东航",
+     "title": "中国东方航空股份有限公司关于永续债利率调整的公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705244.PDF"
+    },
+    {
      "stock_code": "600127",
      "short_name": "金健米业",
      "title": "金健米业关于独立董事任期届满离任的公告",
@@ -254,6 +548,20 @@
      "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705049.PDF"
     },
     {
+     "stock_code": "600191",
+     "short_name": "华资实业",
+     "title": "华资实业第十届董事会第四次会议决议公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705245.PDF"
+    },
+    {
+     "stock_code": "600191",
+     "short_name": "华资实业",
+     "title": "华资实业关于以集中竞价交易方式回购股份的预案",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705248.PDF"
+    },
+    {
      "stock_code": "600234",
      "short_name": "科新发展",
      "title": "山西科新发展股份有限公司2026年第五次临时股东会资料",
@@ -289,6 +597,20 @@
      "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705048.PDF"
     },
     {
+     "stock_code": "600448",
+     "short_name": "华纺股份",
+     "title": "华纺股份：2026年第一次临时股东会法律意见书",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705526.PDF"
+    },
+    {
+     "stock_code": "600448",
+     "short_name": "华纺股份",
+     "title": "华纺股份：2026年第一次临时股东会决议公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705536.PDF"
+    },
+    {
      "stock_code": "600489",
      "short_name": "中金黄金",
      "title": "中金黄金股份有限公司2026年第三次临时股东会会议资料",
@@ -310,11 +632,25 @@
      "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705139.PDF"
     },
     {
+     "stock_code": "600548",
+     "short_name": "深高速",
+     "title": "关于开立募集资金现金管理专用结算账户并使用部分闲置募集资金进行现金管理的公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705541.PDF"
+    },
+    {
      "stock_code": "600635",
      "short_name": "大众公用",
      "title": "H股公告-证券变动月报表",
      "publish_time": "2026-12-04T00:00:00+08:00",
      "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705053.PDF"
+    },
+    {
+     "stock_code": "600653",
+     "short_name": "申华控股",
+     "title": "申华控股关于2026年第三季度业绩说明会召开情况的公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705461.PDF"
     },
     {
      "stock_code": "600713",
@@ -352,6 +688,20 @@
      "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705077.PDF"
     },
     {
+     "stock_code": "600742",
+     "short_name": "富维股份",
+     "title": "关于变更持续督导保荐代表人及持续督导独立财务顾问主办人的公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705456.PDF"
+    },
+    {
+     "stock_code": "600742",
+     "short_name": "富维股份",
+     "title": "关于控股股东质押股份全部解除质押的公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705464.PDF"
+    },
+    {
      "stock_code": "600774",
      "short_name": "汉商集团",
      "title": "汉商集团2026年第三次临时股东会会议材料",
@@ -364,6 +714,13 @@
      "title": "鲁抗医药关于控股子公司获得诺氟沙星胶囊补充申请批准通知书的公告",
      "publish_time": "2026-12-04T00:00:00+08:00",
      "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705156.PDF"
+    },
+    {
+     "stock_code": "600793",
+     "short_name": "宜宾纸业",
+     "title": "关于补缴税款的公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705466.PDF"
     },
     {
      "stock_code": "600903",
@@ -401,6 +758,20 @@
      "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705222.PDF"
     },
     {
+     "stock_code": "600958",
+     "short_name": "东方证券",
+     "title": "东方证券：H股公告（2026年11月证券变动月报表）",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705420.PDF"
+    },
+    {
+     "stock_code": "600969",
+     "short_name": "郴电国际",
+     "title": "郴电国际关于公司2026年度主体信用等级的公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705447.PDF"
+    },
+    {
      "stock_code": "601002",
      "short_name": "晋亿实业",
      "title": "晋亿实业股份有限公司关于回购股份事项前十大股东和前十大无限售条件股东持股情况的公告",
@@ -413,6 +784,13 @@
      "title": "三江购物关于闲置募集资金进行现金管理部分到期赎回的公告",
      "publish_time": "2026-12-04T00:00:00+08:00",
      "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705137.PDF"
+    },
+    {
+     "stock_code": "601123",
+     "short_name": "马矿股份",
+     "title": "关于非独立董事、总审计师辞任的公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705251.PDF"
     },
     {
      "stock_code": "601216",
@@ -434,6 +812,48 @@
      "title": "华电科工：关于召开2026年第三季度业绩说明会的公告",
      "publish_time": "2026-12-04T00:00:00+08:00",
      "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705075.PDF"
+    },
+    {
+     "stock_code": "601298",
+     "short_name": "青岛港",
+     "title": "H股公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705455.PDF"
+    },
+    {
+     "stock_code": "601326",
+     "short_name": "秦港股份",
+     "title": "秦港股份H股公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705419.PDF"
+    },
+    {
+     "stock_code": "601326",
+     "short_name": "秦港股份",
+     "title": "秦皇岛港股份有限公司关于发行股份及支付现金购买资产并募集配套资金暨关联交易的进展公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705439.PDF"
+    },
+    {
+     "stock_code": "601398",
+     "short_name": "工商银行",
+     "title": "工商银行关于2026年二级资本债券（第八期）（债券通）发行完毕的公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705454.PDF"
+    },
+    {
+     "stock_code": "601601",
+     "short_name": "中国太保",
+     "title": "中国太保H股公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705529.PDF"
+    },
+    {
+     "stock_code": "601688",
+     "short_name": "华泰证券",
+     "title": "华泰证券H股公告（截至2026年11月30日股份发行人的证券变动月报表）",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705460.PDF"
     },
     {
      "stock_code": "601702",
@@ -471,6 +891,27 @@
      "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705066.PDF"
     },
     {
+     "stock_code": "603030",
+     "short_name": "全筑股份",
+     "title": "关于股票复牌暨风险提示的公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705459.PDF"
+    },
+    {
+     "stock_code": "603031",
+     "short_name": "安孚科技",
+     "title": "安徽安孚电池科技股份有限公司2026年第四次临时股东会会议资料",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705425.PDF"
+    },
+    {
+     "stock_code": "603031",
+     "short_name": "安孚科技",
+     "title": "安徽安孚电池科技股份有限公司董事会薪酬与考核委员会关于2026年限制性股票激励计划激励对象名单的公示情况说明及核查意见",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705465.PDF"
+    },
+    {
      "stock_code": "603069",
      "short_name": "海汽集团",
      "title": "海汽集团关于变更签字注册会计师的公告",
@@ -499,11 +940,74 @@
      "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705119.PDF"
     },
     {
+     "stock_code": "603185",
+     "short_name": "弘元绿能",
+     "title": "关于使用闲置募集资金进行现金管理到期赎回的公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705446.PDF"
+    },
+    {
      "stock_code": "603190",
      "short_name": "亚通精工",
      "title": "关于为子公司提供担保进展的公告",
      "publish_time": "2026-12-04T00:00:00+08:00",
      "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705108.PDF"
+    },
+    {
+     "stock_code": "603213",
+     "short_name": "镇洋发展",
+     "title": "浙江镇洋发展股份有限公司关于浙江沪杭甬高速公路股份有限公司换股吸收合并浙江镇洋发展股份有限公司暨关联交易事项异议股东现金选择权实施的第一次提示性公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705442.PDF"
+    },
+    {
+     "stock_code": "603213",
+     "short_name": "镇洋发展",
+     "title": "浙江镇洋发展股份有限公司关于浙江沪杭甬高速公路股份有限公司换股吸收合并浙江镇洋发展股份有限公司暨关联交易事项镇洋转债直接承继的提示性公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705443.PDF"
+    },
+    {
+     "stock_code": "603213",
+     "short_name": "镇洋发展",
+     "title": "浙江镇洋发展股份有限公司关于浙江沪杭甬高速公路股份有限公司换股吸收合并浙江镇洋发展股份有限公司暨关联交易事项镇洋转债申报回购请求权的第一次提示性公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705452.PDF"
+    },
+    {
+     "stock_code": "603215",
+     "short_name": "比依股份",
+     "title": "浙江比依电器股份有限公司关于控股股东权益变动触及1%刻度的提示性公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705433.PDF"
+    },
+    {
+     "stock_code": "603228",
+     "short_name": "景旺电子",
+     "title": "景旺电子第五届董事会第十七次会议决议公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705418.PDF"
+    },
+    {
+     "stock_code": "603228",
+     "short_name": "景旺电子",
+     "title": "景旺电子关于2026年第三次临时股东会增加临时提案的公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705429.PDF"
+    },
+    {
+     "stock_code": "603228",
+     "short_name": "景旺电子",
+     "title": "景旺电子2026年第三次临时股东会会议资料（更新后）",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705450.PDF"
+    },
+    {
+     "stock_code": "603229",
+     "short_name": "奥翔药业",
+     "title": "奥翔药业关于取得金融机构股票回购《贷款承诺函》的公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705428.PDF"
     },
     {
      "stock_code": "603229",
@@ -555,11 +1059,39 @@
      "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705062.PDF"
     },
     {
+     "stock_code": "603307",
+     "short_name": "扬州金泉",
+     "title": "关于使用闲置募集资金进行现金管理的公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705423.PDF"
+    },
+    {
      "stock_code": "603336",
      "short_name": "宏辉果蔬",
      "title": "关于召开2026年第三季度业绩说明会的公告",
      "publish_time": "2026-12-04T00:00:00+08:00",
      "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705223.PDF"
+    },
+    {
+     "stock_code": "603337",
+     "short_name": "杰克科技",
+     "title": "北京国枫律师事务所关于杰克科技股份有限公司2026年第一次临时股东会的法律意见书",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705424.PDF"
+    },
+    {
+     "stock_code": "603337",
+     "short_name": "杰克科技",
+     "title": "关于回购注销部分限制性股票及注销回购股份暨通知债权人的公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705445.PDF"
+    },
+    {
+     "stock_code": "603337",
+     "short_name": "杰克科技",
+     "title": "2026年第一次临时股东会决议公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705467.PDF"
     },
     {
      "stock_code": "603382",
@@ -632,6 +1164,97 @@
      "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705109.PDF"
     },
     {
+     "stock_code": "603655",
+     "short_name": "朗博科技",
+     "title": "关于聘任董事会秘书的公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705414.PDF"
+    },
+    {
+     "stock_code": "603655",
+     "short_name": "朗博科技",
+     "title": "关于变更回购股份用途并注销回购库存股的公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705417.PDF"
+    },
+    {
+     "stock_code": "603655",
+     "short_name": "朗博科技",
+     "title": "关于召开2026年第一次临时股东会的通知",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705421.PDF"
+    },
+    {
+     "stock_code": "603655",
+     "short_name": "朗博科技",
+     "title": "第四届董事会第九次会议决议的公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705422.PDF"
+    },
+    {
+     "stock_code": "603655",
+     "short_name": "朗博科技",
+     "title": "关于减少注册资本并修改公司章程的公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705426.PDF"
+    },
+    {
+     "stock_code": "603655",
+     "short_name": "朗博科技",
+     "title": "未来三年（2027-2029年）股东回报规划",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705430.PDF"
+    },
+    {
+     "stock_code": "603655",
+     "short_name": "朗博科技",
+     "title": "公司章程（2026年12月修订）",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705436.PDF"
+    },
+    {
+     "stock_code": "603655",
+     "short_name": "朗博科技",
+     "title": "关于部分募投项目结项并将节余募集资金永久补充流动资金的公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705440.PDF"
+    },
+    {
+     "stock_code": "603655",
+     "short_name": "朗博科技",
+     "title": "国元证券关于常州朗博密封科技股份有限公司部分募投项目结项并将节余募集资金永久补充流动资金的核查意见",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705463.PDF"
+    },
+    {
+     "stock_code": "603686",
+     "short_name": "福龙马",
+     "title": "福龙马：第七届董事会第十二次会议决议公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705240.PDF"
+    },
+    {
+     "stock_code": "603686",
+     "short_name": "福龙马",
+     "title": "福龙马：关于为GLOBAL EXIM TEX LLC提供担保的进展公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705243.PDF"
+    },
+    {
+     "stock_code": "603686",
+     "short_name": "福龙马",
+     "title": "福龙马：关于前期会计差错更正的公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705247.PDF"
+    },
+    {
+     "stock_code": "603686",
+     "short_name": "福龙马",
+     "title": "福龙马：重要前期差错更正情况的鉴证报告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705250.PDF"
+    },
+    {
      "stock_code": "603738",
      "short_name": "泰晶科技",
      "title": "泰晶科技股份有限公司2026年第二次临时股东会会议资料",
@@ -653,6 +1276,13 @@
      "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705157.PDF"
     },
     {
+     "stock_code": "603906",
+     "short_name": "龙蟠科技",
+     "title": "H股公告-截至二零二六年十一月三十日止之股份发行人的证券变动月报表",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705534.PDF"
+    },
+    {
      "stock_code": "603912",
      "short_name": "佳力图",
      "title": "603912：佳力图关于公司及子公司使用部分闲置非公开发行股票募集资金到期赎回及进行现金管理的进展公告",
@@ -665,6 +1295,27 @@
      "title": "中科软关于全资子公司完成工商变更登记并换发营业执照的公告",
      "publish_time": "2026-12-04T00:00:00+08:00",
      "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705161.PDF"
+    },
+    {
+     "stock_code": "603979",
+     "short_name": "金诚信",
+     "title": "金诚信关于“金诚转债”转股数量累计达到转股前公司已发行股份总额10%暨股份变动公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705249.PDF"
+    },
+    {
+     "stock_code": "605007",
+     "short_name": "五洲特纸",
+     "title": "五洲特种纸业集团股份有限公司关于“特纸转债”预计满足转股价格修正条件的提示性公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705246.PDF"
+    },
+    {
+     "stock_code": "605108",
+     "short_name": "同庆楼",
+     "title": "同庆楼关于回购股份注销实施暨股份变动的公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705441.PDF"
     },
     {
      "stock_code": "605189",
@@ -688,11 +1339,81 @@
      "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705069.PDF"
     },
     {
+     "stock_code": "688001",
+     "short_name": "华兴源创",
+     "title": "华兴源创：关于以集中竞价交易方式首次回购公司股份的公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705448.PDF"
+    },
+    {
+     "stock_code": "688006",
+     "short_name": "杭可科技",
+     "title": "关于以集中竞价交易方式回购公司股份的进展公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705239.PDF"
+    },
+    {
+     "stock_code": "688015",
+     "short_name": "交控科技",
+     "title": "交控科技股份有限公司关于完成工商变更登记并换发营业执照的公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705453.PDF"
+    },
+    {
+     "stock_code": "688056",
+     "short_name": "莱伯泰科",
+     "title": "关于变更签字注册会计师的公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705242.PDF"
+    },
+    {
+     "stock_code": "688062",
+     "short_name": "迈威生物",
+     "title": "迈威生物关于使用部分闲置募集资金临时补充流动资金的公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705416.PDF"
+    },
+    {
+     "stock_code": "688062",
+     "short_name": "迈威生物",
+     "title": "国泰海通证券股份有限公司关于迈威（上海）生物科技股份有限公司使用部分闲置募集资金临时补充流动资金的核查意见",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705438.PDF"
+    },
+    {
+     "stock_code": "688062",
+     "short_name": "迈威生物",
+     "title": "迈威生物关于归还临时补充流动资金的募集资金的公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705444.PDF"
+    },
+    {
      "stock_code": "688079",
      "short_name": "美迪凯",
      "title": "杭州美迪凯光电科技股份有限公司关于召开2026年第三季度业绩说明会的公告",
      "publish_time": "2026-12-04T00:00:00+08:00",
      "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705068.PDF"
+    },
+    {
+     "stock_code": "688098",
+     "short_name": "申联生物",
+     "title": "关于拟变更会计师事务所的公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705427.PDF"
+    },
+    {
+     "stock_code": "688098",
+     "short_name": "申联生物",
+     "title": "申联生物医药（上海）股份有限公司2026年第二次临时股东会会议资料",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705434.PDF"
+    },
+    {
+     "stock_code": "688098",
+     "short_name": "申联生物",
+     "title": "关于召开2026年第二次临时股东会的通知",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705451.PDF"
     },
     {
      "stock_code": "688105",
@@ -707,6 +1428,13 @@
      "title": "金山办公关于以集中竞价交易方式回购公司股份的进展公告",
      "publish_time": "2026-12-04T00:00:00+08:00",
      "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705047.PDF"
+    },
+    {
+     "stock_code": "688127",
+     "short_name": "蓝特光学",
+     "title": "2026年第三次临时股东会会议资料",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705458.PDF"
     },
     {
      "stock_code": "688182",
@@ -730,6 +1458,13 @@
      "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705074.PDF"
     },
     {
+     "stock_code": "688272",
+     "short_name": "富吉瑞",
+     "title": "关于更换持续督导保荐机构后重新签订募集资金专户存储三方及四方监管协议的公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705527.PDF"
+    },
+    {
      "stock_code": "688292",
      "short_name": "浩瀚深度",
      "title": "北京浩瀚深度信息技术股份有限公司关于召开2026年第一次临时股东会的通知",
@@ -751,11 +1486,95 @@
      "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705052.PDF"
     },
     {
+     "stock_code": "688428",
+     "short_name": "诺诚健华",
+     "title": "港股公告：证券变动月报表",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705457.PDF"
+    },
+    {
+     "stock_code": "688484",
+     "short_name": "南芯科技",
+     "title": "关于财务负责人离任暨聘任财务负责人的公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705528.PDF"
+    },
+    {
+     "stock_code": "688484",
+     "short_name": "南芯科技",
+     "title": "上海南芯半导体科技股份有限公司章程（2026年12月）",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705532.PDF"
+    },
+    {
+     "stock_code": "688484",
+     "short_name": "南芯科技",
+     "title": "关于变更注册资本及修订公司章程的公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705543.PDF"
+    },
+    {
+     "stock_code": "688519",
+     "short_name": "南亚新材",
+     "title": "公司章程（2026年12月）",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705415.PDF"
+    },
+    {
+     "stock_code": "688519",
+     "short_name": "南亚新材",
+     "title": "国浩律师（上海）事务所关于南亚新材料科技股份有限公司回购注销2025年员工持股计划未解锁股份的法律意见书",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705431.PDF"
+    },
+    {
+     "stock_code": "688519",
+     "short_name": "南亚新材",
+     "title": "2026年第五次临时股东会会议资料",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705432.PDF"
+    },
+    {
+     "stock_code": "688519",
+     "short_name": "南亚新材",
+     "title": "关于召开2026年第五次临时股东会的通知",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705435.PDF"
+    },
+    {
+     "stock_code": "688519",
+     "short_name": "南亚新材",
+     "title": "关于变更公司注册资本、修订《公司章程》并办理工商变更登记的公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705437.PDF"
+    },
+    {
+     "stock_code": "688519",
+     "short_name": "南亚新材",
+     "title": "第四届董事会第六次会议决议公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705449.PDF"
+    },
+    {
+     "stock_code": "688519",
+     "short_name": "南亚新材",
+     "title": "关于回购注销公司2025年员工持股计划未解锁股份并减少公司注册资本的提示性公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705462.PDF"
+    },
+    {
      "stock_code": "688626",
      "short_name": "翔宇医疗",
      "title": "翔宇医疗关于变更签字会计师的公告",
      "publish_time": "2026-12-04T00:00:00+08:00",
      "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705188.PDF"
+    },
+    {
+     "stock_code": "688630",
+     "short_name": "芯碁微装",
+     "title": "港股公告：证券变动月报表",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705525.PDF"
     },
     {
      "stock_code": "688656",
@@ -779,6 +1598,13 @@
      "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705194.PDF"
     },
     {
+     "stock_code": "688737",
+     "short_name": "中自科技",
+     "title": "中自科技股份有限公司关于以集中竞价交易方式回购公司股份方案的公告",
+     "publish_time": "2026-12-04T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225705539.PDF"
+    },
+    {
      "stock_code": "688739",
      "short_name": "成大生物",
      "title": "辽宁成大生物股份有限公司关于以集中竞价交易方式首次回购公司股份的公告",
@@ -798,8 +1624,246 @@
    "label": "今天",
    "start_date": "2026-12-03",
    "end_date": "2026-12-03",
-   "count": 1307,
+   "count": 1342,
    "data": [
+    {
+     "stock_code": "300292",
+     "short_name": "吴通控股",
+     "title": "关于全资子公司完成工商变更登记的公告",
+     "publish_time": "2026-12-03T16:56:07+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705385.PDF"
+    },
+    {
+     "stock_code": "301175",
+     "short_name": "中科环保",
+     "title": "关于投资建设侯马市垃圾焚烧发电项目的进展公告",
+     "publish_time": "2026-12-03T16:54:08+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705384.PDF"
+    },
+    {
+     "stock_code": "300385",
+     "short_name": "ST雪浪",
+     "title": "关于公司提起诉讼的进展公告",
+     "publish_time": "2026-12-03T16:52:09+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705339.PDF"
+    },
+    {
+     "stock_code": "300475",
+     "short_name": "香农芯创",
+     "title": "第五届董事会第二十四次（临时）会议决议公告",
+     "publish_time": "2026-12-03T16:52:09+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705329.PDF"
+    },
+    {
+     "stock_code": "300576",
+     "short_name": "容大感光",
+     "title": "关于拟调整境外子公司投资额的公告",
+     "publish_time": "2026-12-03T16:52:09+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705334.PDF"
+    },
+    {
+     "stock_code": "300909",
+     "short_name": "汇创达",
+     "title": "浙商证券股份有限公司关于深圳市汇创达科技股份有限公司使用闲置募集资金和自有资金进行现金管理的核查意见",
+     "publish_time": "2026-12-03T16:52:09+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705322.PDF"
+    },
+    {
+     "stock_code": "301033",
+     "short_name": "迈普医学",
+     "title": "关于回购股份进展的公告",
+     "publish_time": "2026-12-03T16:52:09+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705327.PDF"
+    },
+    {
+     "stock_code": "300909",
+     "short_name": "汇创达",
+     "title": "关于部分募集资金投资项目再次延期的公告",
+     "publish_time": "2026-12-03T16:52:08+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705324.PDF"
+    },
+    {
+     "stock_code": "300070",
+     "short_name": "碧水源",
+     "title": "北京碧水源科技股份有限公司2026年度第七期超短期融资券发行结果公告",
+     "publish_time": "2026-12-03T16:52:07+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705331.PDF"
+    },
+    {
+     "stock_code": "300475",
+     "short_name": "香农芯创",
+     "title": "关于2026年中期利润分配方案的公告",
+     "publish_time": "2026-12-03T16:52:07+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705328.PDF"
+    },
+    {
+     "stock_code": "300576",
+     "short_name": "容大感光",
+     "title": "第六届董事会第四次会议决议的公告",
+     "publish_time": "2026-12-03T16:52:07+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705333.PDF"
+    },
+    {
+     "stock_code": "300909",
+     "short_name": "汇创达",
+     "title": "关于使用闲置募集资金和自有资金进行现金管理的公告",
+     "publish_time": "2026-12-03T16:52:07+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705321.PDF"
+    },
+    {
+     "stock_code": "300909",
+     "short_name": "汇创达",
+     "title": "第四届董事会第十七次会议决议公告",
+     "publish_time": "2026-12-03T16:52:07+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705323.PDF"
+    },
+    {
+     "stock_code": "300909",
+     "short_name": "汇创达",
+     "title": "浙商证券股份有限公司关于深圳市汇创达科技股份有限公司部分募集资金投资项目再次延期的核查意见",
+     "publish_time": "2026-12-03T16:52:07+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705325.PDF"
+    },
+    {
+     "stock_code": "301033",
+     "short_name": "迈普医学",
+     "title": "回购股份报告书",
+     "publish_time": "2026-12-03T16:52:07+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705326.PDF"
+    },
+    {
+     "stock_code": "301296",
+     "short_name": "新巨丰",
+     "title": "关于完成工商变更登记并换发营业执照的公告",
+     "publish_time": "2026-12-03T16:52:07+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705330.PDF"
+    },
+    {
+     "stock_code": "301588",
+     "short_name": "美新科技",
+     "title": "关于公司为全资子公司提供担保的进展公告",
+     "publish_time": "2026-12-03T16:50:08+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705332.PDF"
+    },
+    {
+     "stock_code": "300232",
+     "short_name": "洲明科技",
+     "title": "关于回购公司股份的进展公告",
+     "publish_time": "2026-12-03T16:44:08+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705292.PDF"
+    },
+    {
+     "stock_code": "300627",
+     "short_name": "华测导航",
+     "title": "关于中证中小投资者服务中心有限责任公司公开征集表决权的公告",
+     "publish_time": "2026-12-03T16:40:08+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705259.PDF"
+    },
+    {
+     "stock_code": "300910",
+     "short_name": "瑞丰新材",
+     "title": "关于首次回购公司股份暨回购进展的公告",
+     "publish_time": "2026-12-03T16:40:08+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705257.PDF"
+    },
+    {
+     "stock_code": "301125",
+     "short_name": "腾亚精工",
+     "title": "关于实际控制人之一致行动人协议转让部分公司股份进展暨取得深圳证券交易所合规性确认书的公告",
+     "publish_time": "2026-12-03T16:40:07+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705258.PDF"
+    },
+    {
+     "stock_code": "300406",
+     "short_name": "九强生物",
+     "title": "关于取得医疗器械注册证书的公告",
+     "publish_time": "2026-12-03T16:32:08+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705229.PDF"
+    },
+    {
+     "stock_code": "300397",
+     "short_name": "天和防务",
+     "title": "关于对外担保的进展公告",
+     "publish_time": "2026-12-03T16:32:07+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705228.PDF"
+    },
+    {
+     "stock_code": "300859",
+     "short_name": "西域旅游",
+     "title": "第七届董事会第二十次会议决议公告",
+     "publish_time": "2026-12-03T16:32:07+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705230.PDF"
+    },
+    {
+     "stock_code": "300859",
+     "short_name": "西域旅游",
+     "title": "关于参股公司对外提供借款的公告",
+     "publish_time": "2026-12-03T16:32:07+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705231.PDF"
+    },
+    {
+     "stock_code": "300702",
+     "short_name": "天宇股份",
+     "title": "关于控股股东部分股份补充质押的公告",
+     "publish_time": "2026-12-03T16:30:08+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705197.PDF"
+    },
+    {
+     "stock_code": "300973",
+     "short_name": "立高食品",
+     "title": "关于2027年度日常关联交易预计的公告",
+     "publish_time": "2026-12-03T16:28:08+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705204.PDF"
+    },
+    {
+     "stock_code": "301263",
+     "short_name": "泰恩康",
+     "title": "关于董事、董事会秘书、副总经理计划增持公司股份的公告",
+     "publish_time": "2026-12-03T16:28:08+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705202.PDF"
+    },
+    {
+     "stock_code": "300226",
+     "short_name": "上海钢联",
+     "title": "关于取得金融机构股票回购专项贷款承诺书的公告",
+     "publish_time": "2026-12-03T16:28:07+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705198.PDF"
+    },
+    {
+     "stock_code": "300973",
+     "short_name": "立高食品",
+     "title": "第四届董事会第三次会议决议公告",
+     "publish_time": "2026-12-03T16:28:07+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705203.PDF"
+    },
+    {
+     "stock_code": "300973",
+     "short_name": "立高食品",
+     "title": "关于受让控股子公司少数股东部分股权暨关联交易的公告",
+     "publish_time": "2026-12-03T16:28:07+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705205.PDF"
+    },
+    {
+     "stock_code": "300998",
+     "short_name": "宁波方正",
+     "title": "关于董事会延期换届选举的提示性公告",
+     "publish_time": "2026-12-03T16:28:07+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705200.PDF"
+    },
+    {
+     "stock_code": "301263",
+     "short_name": "泰恩康",
+     "title": "关于收到公司控股股东、实际控制人、董事长提议回购公司股份的提示性公告",
+     "publish_time": "2026-12-03T16:28:07+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705201.PDF"
+    },
+    {
+     "stock_code": "300808",
+     "short_name": "久量股份",
+     "title": "关于股份回购进展的公告",
+     "publish_time": "2026-12-03T16:28:06+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705196.PDF"
+    },
     {
      "stock_code": "300577",
      "short_name": "开润股份",
@@ -9948,6 +11012,13 @@
      "title": "股东减持股份结果公告",
      "publish_time": "2026-12-03T00:00:00+08:00",
      "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705162.PDF"
+    },
+    {
+     "stock_code": "920871",
+     "short_name": "派特尔",
+     "title": "深圳大象投资顾问有限公司关于珠海市派特尔科技股份有限公司2024年股权激励计划第二个解除限售期解除限售条件未成就暨回购注销部分限制性股票之独立财务顾问报告",
+     "publish_time": "2026-12-03T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705547.PDF"
     }
    ]
   },
@@ -9955,8 +11026,246 @@
    "label": "近2天",
    "start_date": "2026-12-02",
    "end_date": "2026-12-03",
-   "count": 2768,
+   "count": 2803,
    "data": [
+    {
+     "stock_code": "300292",
+     "short_name": "吴通控股",
+     "title": "关于全资子公司完成工商变更登记的公告",
+     "publish_time": "2026-12-03T16:56:07+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705385.PDF"
+    },
+    {
+     "stock_code": "301175",
+     "short_name": "中科环保",
+     "title": "关于投资建设侯马市垃圾焚烧发电项目的进展公告",
+     "publish_time": "2026-12-03T16:54:08+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705384.PDF"
+    },
+    {
+     "stock_code": "300385",
+     "short_name": "ST雪浪",
+     "title": "关于公司提起诉讼的进展公告",
+     "publish_time": "2026-12-03T16:52:09+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705339.PDF"
+    },
+    {
+     "stock_code": "300475",
+     "short_name": "香农芯创",
+     "title": "第五届董事会第二十四次（临时）会议决议公告",
+     "publish_time": "2026-12-03T16:52:09+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705329.PDF"
+    },
+    {
+     "stock_code": "300576",
+     "short_name": "容大感光",
+     "title": "关于拟调整境外子公司投资额的公告",
+     "publish_time": "2026-12-03T16:52:09+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705334.PDF"
+    },
+    {
+     "stock_code": "300909",
+     "short_name": "汇创达",
+     "title": "浙商证券股份有限公司关于深圳市汇创达科技股份有限公司使用闲置募集资金和自有资金进行现金管理的核查意见",
+     "publish_time": "2026-12-03T16:52:09+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705322.PDF"
+    },
+    {
+     "stock_code": "301033",
+     "short_name": "迈普医学",
+     "title": "关于回购股份进展的公告",
+     "publish_time": "2026-12-03T16:52:09+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705327.PDF"
+    },
+    {
+     "stock_code": "300909",
+     "short_name": "汇创达",
+     "title": "关于部分募集资金投资项目再次延期的公告",
+     "publish_time": "2026-12-03T16:52:08+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705324.PDF"
+    },
+    {
+     "stock_code": "300070",
+     "short_name": "碧水源",
+     "title": "北京碧水源科技股份有限公司2026年度第七期超短期融资券发行结果公告",
+     "publish_time": "2026-12-03T16:52:07+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705331.PDF"
+    },
+    {
+     "stock_code": "300475",
+     "short_name": "香农芯创",
+     "title": "关于2026年中期利润分配方案的公告",
+     "publish_time": "2026-12-03T16:52:07+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705328.PDF"
+    },
+    {
+     "stock_code": "300576",
+     "short_name": "容大感光",
+     "title": "第六届董事会第四次会议决议的公告",
+     "publish_time": "2026-12-03T16:52:07+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705333.PDF"
+    },
+    {
+     "stock_code": "300909",
+     "short_name": "汇创达",
+     "title": "关于使用闲置募集资金和自有资金进行现金管理的公告",
+     "publish_time": "2026-12-03T16:52:07+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705321.PDF"
+    },
+    {
+     "stock_code": "300909",
+     "short_name": "汇创达",
+     "title": "第四届董事会第十七次会议决议公告",
+     "publish_time": "2026-12-03T16:52:07+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705323.PDF"
+    },
+    {
+     "stock_code": "300909",
+     "short_name": "汇创达",
+     "title": "浙商证券股份有限公司关于深圳市汇创达科技股份有限公司部分募集资金投资项目再次延期的核查意见",
+     "publish_time": "2026-12-03T16:52:07+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705325.PDF"
+    },
+    {
+     "stock_code": "301033",
+     "short_name": "迈普医学",
+     "title": "回购股份报告书",
+     "publish_time": "2026-12-03T16:52:07+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705326.PDF"
+    },
+    {
+     "stock_code": "301296",
+     "short_name": "新巨丰",
+     "title": "关于完成工商变更登记并换发营业执照的公告",
+     "publish_time": "2026-12-03T16:52:07+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705330.PDF"
+    },
+    {
+     "stock_code": "301588",
+     "short_name": "美新科技",
+     "title": "关于公司为全资子公司提供担保的进展公告",
+     "publish_time": "2026-12-03T16:50:08+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705332.PDF"
+    },
+    {
+     "stock_code": "300232",
+     "short_name": "洲明科技",
+     "title": "关于回购公司股份的进展公告",
+     "publish_time": "2026-12-03T16:44:08+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705292.PDF"
+    },
+    {
+     "stock_code": "300627",
+     "short_name": "华测导航",
+     "title": "关于中证中小投资者服务中心有限责任公司公开征集表决权的公告",
+     "publish_time": "2026-12-03T16:40:08+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705259.PDF"
+    },
+    {
+     "stock_code": "300910",
+     "short_name": "瑞丰新材",
+     "title": "关于首次回购公司股份暨回购进展的公告",
+     "publish_time": "2026-12-03T16:40:08+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705257.PDF"
+    },
+    {
+     "stock_code": "301125",
+     "short_name": "腾亚精工",
+     "title": "关于实际控制人之一致行动人协议转让部分公司股份进展暨取得深圳证券交易所合规性确认书的公告",
+     "publish_time": "2026-12-03T16:40:07+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705258.PDF"
+    },
+    {
+     "stock_code": "300406",
+     "short_name": "九强生物",
+     "title": "关于取得医疗器械注册证书的公告",
+     "publish_time": "2026-12-03T16:32:08+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705229.PDF"
+    },
+    {
+     "stock_code": "300397",
+     "short_name": "天和防务",
+     "title": "关于对外担保的进展公告",
+     "publish_time": "2026-12-03T16:32:07+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705228.PDF"
+    },
+    {
+     "stock_code": "300859",
+     "short_name": "西域旅游",
+     "title": "第七届董事会第二十次会议决议公告",
+     "publish_time": "2026-12-03T16:32:07+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705230.PDF"
+    },
+    {
+     "stock_code": "300859",
+     "short_name": "西域旅游",
+     "title": "关于参股公司对外提供借款的公告",
+     "publish_time": "2026-12-03T16:32:07+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705231.PDF"
+    },
+    {
+     "stock_code": "300702",
+     "short_name": "天宇股份",
+     "title": "关于控股股东部分股份补充质押的公告",
+     "publish_time": "2026-12-03T16:30:08+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705197.PDF"
+    },
+    {
+     "stock_code": "300973",
+     "short_name": "立高食品",
+     "title": "关于2027年度日常关联交易预计的公告",
+     "publish_time": "2026-12-03T16:28:08+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705204.PDF"
+    },
+    {
+     "stock_code": "301263",
+     "short_name": "泰恩康",
+     "title": "关于董事、董事会秘书、副总经理计划增持公司股份的公告",
+     "publish_time": "2026-12-03T16:28:08+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705202.PDF"
+    },
+    {
+     "stock_code": "300226",
+     "short_name": "上海钢联",
+     "title": "关于取得金融机构股票回购专项贷款承诺书的公告",
+     "publish_time": "2026-12-03T16:28:07+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705198.PDF"
+    },
+    {
+     "stock_code": "300973",
+     "short_name": "立高食品",
+     "title": "第四届董事会第三次会议决议公告",
+     "publish_time": "2026-12-03T16:28:07+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705203.PDF"
+    },
+    {
+     "stock_code": "300973",
+     "short_name": "立高食品",
+     "title": "关于受让控股子公司少数股东部分股权暨关联交易的公告",
+     "publish_time": "2026-12-03T16:28:07+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705205.PDF"
+    },
+    {
+     "stock_code": "300998",
+     "short_name": "宁波方正",
+     "title": "关于董事会延期换届选举的提示性公告",
+     "publish_time": "2026-12-03T16:28:07+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705200.PDF"
+    },
+    {
+     "stock_code": "301263",
+     "short_name": "泰恩康",
+     "title": "关于收到公司控股股东、实际控制人、董事长提议回购公司股份的提示性公告",
+     "publish_time": "2026-12-03T16:28:07+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705201.PDF"
+    },
+    {
+     "stock_code": "300808",
+     "short_name": "久量股份",
+     "title": "关于股份回购进展的公告",
+     "publish_time": "2026-12-03T16:28:06+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705196.PDF"
+    },
     {
      "stock_code": "300577",
      "short_name": "开润股份",
@@ -19105,6 +20414,13 @@
      "title": "股东减持股份结果公告",
      "publish_time": "2026-12-03T00:00:00+08:00",
      "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705162.PDF"
+    },
+    {
+     "stock_code": "920871",
+     "short_name": "派特尔",
+     "title": "深圳大象投资顾问有限公司关于珠海市派特尔科技股份有限公司2024年股权激励计划第二个解除限售期解除限售条件未成就暨回购注销部分限制性股票之独立财务顾问报告",
+     "publish_time": "2026-12-03T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705547.PDF"
     },
     {
      "stock_code": "300888",
@@ -29339,8 +30655,246 @@
    "label": "近3天",
    "start_date": "2026-12-01",
    "end_date": "2026-12-03",
-   "count": 4393,
+   "count": 4428,
    "data": [
+    {
+     "stock_code": "300292",
+     "short_name": "吴通控股",
+     "title": "关于全资子公司完成工商变更登记的公告",
+     "publish_time": "2026-12-03T16:56:07+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705385.PDF"
+    },
+    {
+     "stock_code": "301175",
+     "short_name": "中科环保",
+     "title": "关于投资建设侯马市垃圾焚烧发电项目的进展公告",
+     "publish_time": "2026-12-03T16:54:08+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705384.PDF"
+    },
+    {
+     "stock_code": "300385",
+     "short_name": "ST雪浪",
+     "title": "关于公司提起诉讼的进展公告",
+     "publish_time": "2026-12-03T16:52:09+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705339.PDF"
+    },
+    {
+     "stock_code": "300475",
+     "short_name": "香农芯创",
+     "title": "第五届董事会第二十四次（临时）会议决议公告",
+     "publish_time": "2026-12-03T16:52:09+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705329.PDF"
+    },
+    {
+     "stock_code": "300576",
+     "short_name": "容大感光",
+     "title": "关于拟调整境外子公司投资额的公告",
+     "publish_time": "2026-12-03T16:52:09+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705334.PDF"
+    },
+    {
+     "stock_code": "300909",
+     "short_name": "汇创达",
+     "title": "浙商证券股份有限公司关于深圳市汇创达科技股份有限公司使用闲置募集资金和自有资金进行现金管理的核查意见",
+     "publish_time": "2026-12-03T16:52:09+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705322.PDF"
+    },
+    {
+     "stock_code": "301033",
+     "short_name": "迈普医学",
+     "title": "关于回购股份进展的公告",
+     "publish_time": "2026-12-03T16:52:09+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705327.PDF"
+    },
+    {
+     "stock_code": "300909",
+     "short_name": "汇创达",
+     "title": "关于部分募集资金投资项目再次延期的公告",
+     "publish_time": "2026-12-03T16:52:08+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705324.PDF"
+    },
+    {
+     "stock_code": "300070",
+     "short_name": "碧水源",
+     "title": "北京碧水源科技股份有限公司2026年度第七期超短期融资券发行结果公告",
+     "publish_time": "2026-12-03T16:52:07+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705331.PDF"
+    },
+    {
+     "stock_code": "300475",
+     "short_name": "香农芯创",
+     "title": "关于2026年中期利润分配方案的公告",
+     "publish_time": "2026-12-03T16:52:07+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705328.PDF"
+    },
+    {
+     "stock_code": "300576",
+     "short_name": "容大感光",
+     "title": "第六届董事会第四次会议决议的公告",
+     "publish_time": "2026-12-03T16:52:07+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705333.PDF"
+    },
+    {
+     "stock_code": "300909",
+     "short_name": "汇创达",
+     "title": "关于使用闲置募集资金和自有资金进行现金管理的公告",
+     "publish_time": "2026-12-03T16:52:07+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705321.PDF"
+    },
+    {
+     "stock_code": "300909",
+     "short_name": "汇创达",
+     "title": "第四届董事会第十七次会议决议公告",
+     "publish_time": "2026-12-03T16:52:07+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705323.PDF"
+    },
+    {
+     "stock_code": "300909",
+     "short_name": "汇创达",
+     "title": "浙商证券股份有限公司关于深圳市汇创达科技股份有限公司部分募集资金投资项目再次延期的核查意见",
+     "publish_time": "2026-12-03T16:52:07+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705325.PDF"
+    },
+    {
+     "stock_code": "301033",
+     "short_name": "迈普医学",
+     "title": "回购股份报告书",
+     "publish_time": "2026-12-03T16:52:07+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705326.PDF"
+    },
+    {
+     "stock_code": "301296",
+     "short_name": "新巨丰",
+     "title": "关于完成工商变更登记并换发营业执照的公告",
+     "publish_time": "2026-12-03T16:52:07+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705330.PDF"
+    },
+    {
+     "stock_code": "301588",
+     "short_name": "美新科技",
+     "title": "关于公司为全资子公司提供担保的进展公告",
+     "publish_time": "2026-12-03T16:50:08+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705332.PDF"
+    },
+    {
+     "stock_code": "300232",
+     "short_name": "洲明科技",
+     "title": "关于回购公司股份的进展公告",
+     "publish_time": "2026-12-03T16:44:08+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705292.PDF"
+    },
+    {
+     "stock_code": "300627",
+     "short_name": "华测导航",
+     "title": "关于中证中小投资者服务中心有限责任公司公开征集表决权的公告",
+     "publish_time": "2026-12-03T16:40:08+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705259.PDF"
+    },
+    {
+     "stock_code": "300910",
+     "short_name": "瑞丰新材",
+     "title": "关于首次回购公司股份暨回购进展的公告",
+     "publish_time": "2026-12-03T16:40:08+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705257.PDF"
+    },
+    {
+     "stock_code": "301125",
+     "short_name": "腾亚精工",
+     "title": "关于实际控制人之一致行动人协议转让部分公司股份进展暨取得深圳证券交易所合规性确认书的公告",
+     "publish_time": "2026-12-03T16:40:07+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705258.PDF"
+    },
+    {
+     "stock_code": "300406",
+     "short_name": "九强生物",
+     "title": "关于取得医疗器械注册证书的公告",
+     "publish_time": "2026-12-03T16:32:08+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705229.PDF"
+    },
+    {
+     "stock_code": "300397",
+     "short_name": "天和防务",
+     "title": "关于对外担保的进展公告",
+     "publish_time": "2026-12-03T16:32:07+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705228.PDF"
+    },
+    {
+     "stock_code": "300859",
+     "short_name": "西域旅游",
+     "title": "第七届董事会第二十次会议决议公告",
+     "publish_time": "2026-12-03T16:32:07+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705230.PDF"
+    },
+    {
+     "stock_code": "300859",
+     "short_name": "西域旅游",
+     "title": "关于参股公司对外提供借款的公告",
+     "publish_time": "2026-12-03T16:32:07+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705231.PDF"
+    },
+    {
+     "stock_code": "300702",
+     "short_name": "天宇股份",
+     "title": "关于控股股东部分股份补充质押的公告",
+     "publish_time": "2026-12-03T16:30:08+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705197.PDF"
+    },
+    {
+     "stock_code": "300973",
+     "short_name": "立高食品",
+     "title": "关于2027年度日常关联交易预计的公告",
+     "publish_time": "2026-12-03T16:28:08+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705204.PDF"
+    },
+    {
+     "stock_code": "301263",
+     "short_name": "泰恩康",
+     "title": "关于董事、董事会秘书、副总经理计划增持公司股份的公告",
+     "publish_time": "2026-12-03T16:28:08+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705202.PDF"
+    },
+    {
+     "stock_code": "300226",
+     "short_name": "上海钢联",
+     "title": "关于取得金融机构股票回购专项贷款承诺书的公告",
+     "publish_time": "2026-12-03T16:28:07+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705198.PDF"
+    },
+    {
+     "stock_code": "300973",
+     "short_name": "立高食品",
+     "title": "第四届董事会第三次会议决议公告",
+     "publish_time": "2026-12-03T16:28:07+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705203.PDF"
+    },
+    {
+     "stock_code": "300973",
+     "short_name": "立高食品",
+     "title": "关于受让控股子公司少数股东部分股权暨关联交易的公告",
+     "publish_time": "2026-12-03T16:28:07+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705205.PDF"
+    },
+    {
+     "stock_code": "300998",
+     "short_name": "宁波方正",
+     "title": "关于董事会延期换届选举的提示性公告",
+     "publish_time": "2026-12-03T16:28:07+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705200.PDF"
+    },
+    {
+     "stock_code": "301263",
+     "short_name": "泰恩康",
+     "title": "关于收到公司控股股东、实际控制人、董事长提议回购公司股份的提示性公告",
+     "publish_time": "2026-12-03T16:28:07+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705201.PDF"
+    },
+    {
+     "stock_code": "300808",
+     "short_name": "久量股份",
+     "title": "关于股份回购进展的公告",
+     "publish_time": "2026-12-03T16:28:06+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705196.PDF"
+    },
     {
      "stock_code": "300577",
      "short_name": "开润股份",
@@ -38489,6 +40043,13 @@
      "title": "股东减持股份结果公告",
      "publish_time": "2026-12-03T00:00:00+08:00",
      "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705162.PDF"
+    },
+    {
+     "stock_code": "920871",
+     "short_name": "派特尔",
+     "title": "深圳大象投资顾问有限公司关于珠海市派特尔科技股份有限公司2024年股权激励计划第二个解除限售期解除限售条件未成就暨回购注销部分限制性股票之独立财务顾问报告",
+     "publish_time": "2026-12-03T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225705547.PDF"
     },
     {
      "stock_code": "300888",
