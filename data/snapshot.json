@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-04T07:30:24+08:00",
- "last_scraped_at": "2026-12-04T07:30:24+08:00",
+ "generated_at": "2026-12-04T08:00:32+08:00",
+ "last_scraped_at": "2026-12-04T08:00:32+08:00",
  "ranges": {
   "tomorrow": {
    "label": "明天",
@@ -13,8 +13,22 @@
    "label": "今天",
    "start_date": "2026-12-04",
    "end_date": "2026-12-04",
-   "count": 893,
+   "count": 895,
    "data": [
+    {
+     "stock_code": "300450",
+     "short_name": "先导智能",
+     "title": "H股公告-翌日披露报表",
+     "publish_time": "2026-12-04T07:50:45+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225707239.PDF"
+    },
+    {
+     "stock_code": "300943",
+     "short_name": "春晖智控",
+     "title": "关于公司发行股份及支付现金购买资产暨关联交易事项获得深圳证券交易所并购重组审核委员会审核通过的公告",
+     "publish_time": "2026-12-04T07:42:08+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225707237.PDF"
+    },
     {
      "stock_code": "000008",
      "short_name": "神州高铁",
@@ -6272,8 +6286,22 @@
    "label": "近2天",
    "start_date": "2026-12-03",
    "end_date": "2026-12-04",
-   "count": 2235,
+   "count": 2237,
    "data": [
+    {
+     "stock_code": "300450",
+     "short_name": "先导智能",
+     "title": "H股公告-翌日披露报表",
+     "publish_time": "2026-12-04T07:50:45+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225707239.PDF"
+    },
+    {
+     "stock_code": "300943",
+     "short_name": "春晖智控",
+     "title": "关于公司发行股份及支付现金购买资产暨关联交易事项获得深圳证券交易所并购重组审核委员会审核通过的公告",
+     "publish_time": "2026-12-04T07:42:08+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225707237.PDF"
+    },
     {
      "stock_code": "000008",
      "short_name": "神州高铁",
@@ -21925,8 +21953,22 @@
    "label": "近3天",
    "start_date": "2026-12-02",
    "end_date": "2026-12-04",
-   "count": 3696,
+   "count": 3698,
    "data": [
+    {
+     "stock_code": "300450",
+     "short_name": "先导智能",
+     "title": "H股公告-翌日披露报表",
+     "publish_time": "2026-12-04T07:50:45+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225707239.PDF"
+    },
+    {
+     "stock_code": "300943",
+     "short_name": "春晖智控",
+     "title": "关于公司发行股份及支付现金购买资产暨关联交易事项获得深圳证券交易所并购重组审核委员会审核通过的公告",
+     "publish_time": "2026-12-04T07:42:08+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225707237.PDF"
+    },
     {
      "stock_code": "000008",
      "short_name": "神州高铁",
