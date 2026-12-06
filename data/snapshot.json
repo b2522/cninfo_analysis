@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-06T18:00:33+08:00",
- "last_scraped_at": "2026-12-06T18:00:33+08:00",
+ "generated_at": "2026-12-06T18:30:26+08:00",
+ "last_scraped_at": "2026-12-06T18:30:26+08:00",
  "ranges": {
   "tomorrow": {
    "label": "明天",
    "start_date": "2026-12-07",
    "end_date": "2026-12-07",
-   "count": 51,
+   "count": 52,
    "data": [
     {
      "stock_code": "000524",
@@ -21,6 +21,13 @@
      "title": "关于收到部分房屋征收补偿款的公告",
      "publish_time": "2026-12-07T00:00:00+08:00",
      "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-07/1225708503.PDF"
+    },
+    {
+     "stock_code": "000921",
+     "short_name": "海信家电",
+     "title": "关于收到青岛证监局对公司采取责令改正措施决定的公告",
+     "publish_time": "2026-12-07T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-07/1225710451.pdf"
     },
     {
      "stock_code": "001239",
