@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-13T19:00:32+08:00",
- "last_scraped_at": "2026-12-13T19:00:32+08:00",
+ "generated_at": "2026-12-13T19:30:32+08:00",
+ "last_scraped_at": "2026-12-13T19:30:32+08:00",
  "ranges": {
   "tomorrow": {
    "label": "明天",
    "start_date": "2026-12-14",
    "end_date": "2026-12-14",
-   "count": 146,
+   "count": 147,
    "data": [
     {
      "stock_code": "000530",
@@ -364,6 +364,13 @@
      "title": "关于公司股票存在可能因股价低于面值被终止上市的第一次风险提示公告",
      "publish_time": "2026-12-14T00:00:00+08:00",
      "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-14/1225721786.PDF"
+    },
+    {
+     "stock_code": "300253",
+     "short_name": "卫宁健康",
+     "title": "2026年12月11日投资者关系活动记录表",
+     "publish_time": "2026-12-14T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-14/1225723327.pdf"
     },
     {
      "stock_code": "300712",
