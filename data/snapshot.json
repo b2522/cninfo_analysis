@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-20T17:30:44+08:00",
- "last_scraped_at": "2026-12-20T17:30:44+08:00",
+ "generated_at": "2026-12-20T18:00:52+08:00",
+ "last_scraped_at": "2026-12-20T18:00:52+08:00",
  "ranges": {
   "tomorrow": {
    "label": "明天",
@@ -798,15 +798,30 @@
    "label": "今天",
    "start_date": "2026-12-20",
    "end_date": "2026-12-20",
-   "count": 0,
-   "data": []
+   "count": 1,
+   "data": [
+    {
+     "stock_code": "920575",
+     "short_name": "*ST康乐",
+     "title": "关于财务投资人未能按期履行《财务支持协议》的风险提示公告",
+     "publish_time": "2026-12-20T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-20/1225735529.PDF"
+    }
+   ]
   },
   "last2": {
    "label": "近2天",
    "start_date": "2026-12-19",
    "end_date": "2026-12-20",
-   "count": 1354,
+   "count": 1355,
    "data": [
+    {
+     "stock_code": "920575",
+     "short_name": "*ST康乐",
+     "title": "关于财务投资人未能按期履行《财务支持协议》的风险提示公告",
+     "publish_time": "2026-12-20T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-20/1225735529.PDF"
+    },
     {
      "stock_code": "000002",
      "short_name": "万科A",
@@ -10291,8 +10306,15 @@
    "label": "近3天",
    "start_date": "2026-12-18",
    "end_date": "2026-12-20",
-   "count": 2342,
+   "count": 2343,
    "data": [
+    {
+     "stock_code": "920575",
+     "short_name": "*ST康乐",
+     "title": "关于财务投资人未能按期履行《财务支持协议》的风险提示公告",
+     "publish_time": "2026-12-20T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-20/1225735529.PDF"
+    },
     {
      "stock_code": "000002",
      "short_name": "万科A",
