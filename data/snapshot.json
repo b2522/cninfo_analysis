@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-23T20:30:46+08:00",
- "last_scraped_at": "2026-12-23T20:30:46+08:00",
+ "generated_at": "2026-12-23T21:00:39+08:00",
+ "last_scraped_at": "2026-12-23T21:00:39+08:00",
  "ranges": {
   "tomorrow": {
    "label": "明天",
    "start_date": "2026-12-24",
    "end_date": "2026-12-24",
-   "count": 1042,
+   "count": 1067,
    "data": [
     {
      "stock_code": "000032",
@@ -30,11 +30,25 @@
      "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225740507.PDF"
     },
     {
+     "stock_code": "000078",
+     "short_name": "ST海王",
+     "title": "关于收到非经营性资金占用部分偿付款项的公告",
+     "publish_time": "2026-12-24T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225741741.PDF"
+    },
+    {
      "stock_code": "000088",
      "short_name": "盐 田 港",
      "title": "投资者关系活动记录表",
      "publish_time": "2026-12-24T00:00:00+08:00",
      "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225740791.PDF"
+    },
+    {
+     "stock_code": "000333",
+     "short_name": "美的集团",
+     "title": "关于控股股东及其一致行动人之间内部协议转让股份的提示性公告",
+     "publish_time": "2026-12-24T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225741738.PDF"
     },
     {
      "stock_code": "000408",
@@ -513,6 +527,13 @@
      "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225740250.PDF"
     },
     {
+     "stock_code": "000875",
+     "short_name": "电投绿能",
+     "title": "关于实际控制人及一致行动人增持股份计划实施进展的公告",
+     "publish_time": "2026-12-24T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225741704.PDF"
+    },
+    {
      "stock_code": "000876",
      "short_name": "新 希 望",
      "title": "关于召开2026年第三次临时股东会的提示性公告",
@@ -798,6 +819,13 @@
      "title": "股票交易异常波动暨风险提示公告",
      "publish_time": "2026-12-24T00:00:00+08:00",
      "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225740934.PDF"
+    },
+    {
+     "stock_code": "002101",
+     "short_name": "广东鸿图",
+     "title": "股票交易异常波动公告",
+     "publish_time": "2026-12-24T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225741735.PDF"
     },
     {
      "stock_code": "002103",
@@ -3523,6 +3551,20 @@
      "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225741169.PDF"
     },
     {
+     "stock_code": "600325",
+     "short_name": "华发股份",
+     "title": "华发股份关于公司主体及“华发定转”信用评级下调的公告",
+     "publish_time": "2026-12-24T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225741739.PDF"
+    },
+    {
+     "stock_code": "600325",
+     "short_name": "华发股份",
+     "title": "珠海华发实业股份有限公司向特定对象发行可转换公司债券第三次临时受托管理事务报告（2026年度）",
+     "publish_time": "2026-12-24T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225741740.PDF"
+    },
+    {
      "stock_code": "600326",
      "short_name": "西藏天路",
      "title": "珠穆朗玛律师事务所关于西藏天路2026年第三次临时股东会法律意见书",
@@ -5070,6 +5112,13 @@
      "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225740054.PDF"
     },
     {
+     "stock_code": "603183",
+     "short_name": "建研院",
+     "title": "关于江苏瀚启投资有限公司要约收购公司股份交割完成的公告",
+     "publish_time": "2026-12-24T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225741748.PDF"
+    },
+    {
      "stock_code": "603186",
      "short_name": "华正新材",
      "title": "浙江华正新材料股份有限公司关于以集中竞价交易方式回购股份的进展公告",
@@ -5145,6 +5194,69 @@
      "title": "浙江镇洋发展股份有限公司关于主动终止上市的方案",
      "publish_time": "2026-12-24T00:00:00+08:00",
      "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225741233.PDF"
+    },
+    {
+     "stock_code": "603221",
+     "short_name": "爱丽家居",
+     "title": "爱丽家居科技股份有限公司关于召开2027年第一次临时股东会的通知",
+     "publish_time": "2026-12-24T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225741722.PDF"
+    },
+    {
+     "stock_code": "603221",
+     "short_name": "爱丽家居",
+     "title": "爱丽家居科技股份有限公司第四届董事会第二次会议决议",
+     "publish_time": "2026-12-24T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225741724.PDF"
+    },
+    {
+     "stock_code": "603221",
+     "short_name": "爱丽家居",
+     "title": "爱丽家居科技股份有限公司拟资产转让所涉及的土地使用权及地上附着物资产评估报告（中联沪评字【2026】第167号）",
+     "publish_time": "2026-12-24T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225741725.PDF"
+    },
+    {
+     "stock_code": "603221",
+     "short_name": "爱丽家居",
+     "title": "爱丽家居科技股份有限公司关于向公司实际控制人出售资产暨关联交易的公告",
+     "publish_time": "2026-12-24T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225741726.PDF"
+    },
+    {
+     "stock_code": "603221",
+     "short_name": "爱丽家居",
+     "title": "爱丽家居科技股份有限公司拟股权收购涉及的武汉欧康诺电子科技股份有限公司股权全部权益资产评估报告（中联沪评字【2026】第168号）",
+     "publish_time": "2026-12-24T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225741727.PDF"
+    },
+    {
+     "stock_code": "603221",
+     "short_name": "爱丽家居",
+     "title": "爱丽家居科技股份有限公司关于向控股股东出售资产暨关联交易的公告",
+     "publish_time": "2026-12-24T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225741728.PDF"
+    },
+    {
+     "stock_code": "603221",
+     "short_name": "爱丽家居",
+     "title": "武汉欧康诺电子科技股份有限公司审计报告2025年度、2026年1-7月（苏公W[2026]A1266号）",
+     "publish_time": "2026-12-24T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225741729.PDF"
+    },
+    {
+     "stock_code": "603221",
+     "short_name": "爱丽家居",
+     "title": "爱丽家居科技股份有限公司第四届董事会第二次会议决议公告",
+     "publish_time": "2026-12-24T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225741730.PDF"
+    },
+    {
+     "stock_code": "603221",
+     "short_name": "爱丽家居",
+     "title": "爱丽家居科技股份有限公司关于现金购买资产暨关联交易的公告",
+     "publish_time": "2026-12-24T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225741731.PDF"
     },
     {
      "stock_code": "603225",
@@ -6118,6 +6230,69 @@
      "title": "龙芯中科第三届董事会第二次会议决议公告",
      "publish_time": "2026-12-24T00:00:00+08:00",
      "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225740569.PDF"
+    },
+    {
+     "stock_code": "688066",
+     "short_name": "*ST航图",
+     "title": "关于公司股票及可转换公司债券可能被终止上市的首次风险提示公告",
+     "publish_time": "2026-12-24T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225741721.PDF"
+    },
+    {
+     "stock_code": "688072",
+     "short_name": "拓荆科技",
+     "title": "北京市中伦律师事务所关于拓荆科技股份有限公司2026 年第六次临时股东会的法律意见书",
+     "publish_time": "2026-12-24T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225741747.PDF"
+    },
+    {
+     "stock_code": "688072",
+     "short_name": "拓荆科技",
+     "title": "中信建投证券股份有限公司关于拓荆科技股份有限公司新增认定核心技术人员的核查意见",
+     "publish_time": "2026-12-24T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225741749.PDF"
+    },
+    {
+     "stock_code": "688072",
+     "short_name": "拓荆科技",
+     "title": "关于制定、修订公司部分治理制度的公告",
+     "publish_time": "2026-12-24T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225741754.PDF"
+    },
+    {
+     "stock_code": "688072",
+     "short_name": "拓荆科技",
+     "title": "关于公司董事会完成换届选举暨聘任高级管理人员、证券事务代表及新增认定核心技术人员的公告",
+     "publish_time": "2026-12-24T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225741755.PDF"
+    },
+    {
+     "stock_code": "688072",
+     "short_name": "拓荆科技",
+     "title": "北京市中伦（上海）律师事务所关于中证中小投资者服务中心有限责任公司公开征集拓荆科技股份有限公司投票权的法律意见书",
+     "publish_time": "2026-12-24T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225741756.PDF"
+    },
+    {
+     "stock_code": "688072",
+     "short_name": "拓荆科技",
+     "title": "2026年第六次临时股东会决议公告",
+     "publish_time": "2026-12-24T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225741757.PDF"
+    },
+    {
+     "stock_code": "688072",
+     "short_name": "拓荆科技",
+     "title": "拓荆科技股份有限公司信息披露管理制度",
+     "publish_time": "2026-12-24T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225741758.PDF"
+    },
+    {
+     "stock_code": "688072",
+     "short_name": "拓荆科技",
+     "title": "关于聘任公司董事会秘书的公告",
+     "publish_time": "2026-12-24T00:00:00+08:00",
+     "pdf_url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225741759.PDF"
     },
     {
      "stock_code": "688082",
